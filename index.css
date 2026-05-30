@@ -1,0 +1,80 @@
+body {
+    background-color: #2400FF;
+    font-family: "Overpass", sans-serif;
+}
+
+
+#navbar {
+    background-color: #FFBF00
+}
+
+#list-acct-list:hover {
+    color: #FFBF00;
+}
+
+#list-deposit-list:hover {
+    color: #FFBF00;
+}
+
+#list-transfer-list:hover {
+    color: #FFBF00;
+}
+
+#list-viewAcct-list:hover {
+    color: #FFBF00;
+}
+
+.titleColor {
+    color: #2400FF;
+}
+
+.titleColor:hover {
+    color: #2400FF;
+}
+
+.textColor {
+    color: #807040;
+}
+
+.textColor:hover {
+    color: #2400FF;
+}
+
+.acct-numb {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.acct-name {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+#deposit-Btn {
+    color: #2400FF;
+    background-color: #FFBF00;
+}
+
+#transferBtn {
+    color: #2400FF;
+    background-color: #FFBF00;
+}
+
+.acct-info-section {
+    color: #2400FF;
+    background-color: #FFBF00;
+}
+
+#eye-icon {
+    cursor: pointer;
+}
+ 
+#transfer-Btn {
+    color: #2400FF;
+    background-color: #FFBF00;
+    border-radius: 5px;
+}
+
+#deposit-alert, #transfer-alert {
+    display: none;
+}
